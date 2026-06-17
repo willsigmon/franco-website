@@ -1,0 +1,73 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto,
+    Helvetica, Arial, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-navy-950 text-navy-100 antialiased;
+  font-family: var(--font-sans);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  @apply text-white;
+  letter-spacing: -0.015em;
+}
+
+@layer components {
+  .container-px {
+    @apply mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-12;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-copper-500 px-5 py-3 text-base font-semibold text-navy-950 shadow-lg shadow-copper-500/20 transition hover:bg-copper-400 hover:shadow-copper-500/40 focus:outline-none focus-visible:ring-2 focus-visible:ring-copper-300 focus-visible:ring-offset-2 focus-visible:ring-offset-navy-950;
+  }
+
+  .btn-emergency {
+    @apply relative inline-flex items-center justify-center gap-2 rounded-lg bg-red-600 px-5 py-3 text-base font-bold text-white shadow-lg shadow-red-600/30 transition hover:bg-red-500;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg border border-navy-700 bg-navy-900/70 px-5 py-3 text-base font-semibold text-white backdrop-blur transition hover:border-copper-500 hover:bg-navy-800;
+  }
+
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2 text-sm font-medium text-navy-200 transition hover:bg-navy-800 hover:text-white;
+  }
+
+  .card {
+    @apply rounded-2xl border border-navy-800 bg-navy-900/60 p-6 backdrop-blur transition hover:border-copper-500/60 hover:bg-navy-900;
+  }
+
+  .eyebrow {
+    @apply inline-flex items-center gap-2 rounded-full border border-copper-500/30 bg-copper-500/10 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-copper-300;
+  }
+
+  .section {
+    @apply py-16 sm:py-20 lg:py-24;
+  }
+
+  .prose-quiet {
+    @apply text-base leading-relaxed text-navy-200;
+  }
+
+  .input-field {
+    @apply w-full rounded-lg border border-navy-700 bg-navy-950/60 px-4 py-3 text-white placeholder-navy-400 transition focus:border-copper-500 focus:outline-none focus:ring-2 focus:ring-copper-500/40;
+  }
+
+  .label-field {
+    @apply mb-1.5 block text-sm font-medium text-navy-100;
+  }
+}
